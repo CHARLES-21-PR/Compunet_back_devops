@@ -1,0 +1,174 @@
+Listado de rutas de carpetas para el volumen BUP
+El n£mero de serie del volumen es 7809-C4FB
+D:.
+|   .editorconfig
+|   .env.example
+|   .gitattributes
+|   .gitignore
+|   artisan
+|   composer.json
+|   composer.lock
+|   estructura.txt
+|   package.json
+|   phpunit.xml
+|   README.md
+|   vite.config.js
+|   
++---app
+|   +---Enums
+|   |       OrderStatus.php
+|   |       
+|   +---Exports
+|   |       OrdersExport.php
+|   |       
+|   +---Facades
+|   |       Shop.php
+|   |       
+|   +---Http
+|   |   +---Controllers
+|   |   |   |   AuthController.php
+|   |   |   |   Controller.php
+|   |   |   |   
+|   |   |   \---Api
+|   |   |           CartController.php
+|   |   |           CategoryController.php
+|   |   |           CheckoutController.php
+|   |   |           DashboardController.php
+|   |   |           InvoiceController.php
+|   |   |           OrderController.php
+|   |   |           ProductController.php
+|   |   |           UserController.php
+|   |   |           
+|   |   \---Middleware
+|   |           AdminMiddleware.php
+|   |           ForceJsonResponse.php
+|   |           
+|   +---Models
+|   |       Category.php
+|   |       Order.php
+|   |       OrderItem.php
+|   |       Payment.php
+|   |       Product.php
+|   |       User.php
+|   |       
+|   +---Providers
+|   |       AppServiceProvider.php
+|   |       
+|   \---Services
+|           CartService.php
+|           CheckoutService.php
+|           GreenterService.php
+|           InventoryService.php
+|           InvoiceService.php
+|           PaymentService.php
+|           ShippingService.php
+|           ShopManager.php
+|           
++---bootstrap
+|   |   app.php
+|   |   providers.php
+|   |   
+|   \---cache
+|           .gitignore
+|           
++---config
+|       app.php
+|       auth.php
+|       cache.php
+|       cors.php
+|       database.php
+|       excel.php
+|       filesystems.php
+|       logging.php
+|       mail.php
+|       queue.php
+|       sanctum.php
+|       services.php
+|       session.php
+|       
++---database
+|   |   .gitignore
+|   |   
+|   +---factories
+|   |       UserFactory.php
+|   |       
+|   +---migrations
+|   |       0001_01_01_000000_create_users_table.php
+|   |       0001_01_01_000001_create_cache_table.php
+|   |       0001_01_01_000002_create_jobs_table.php
+|   |       2025_12_04_065914_create_categories_table.php
+|   |       2025_12_04_070609_create_products_table.php
+|   |       2025_12_08_061524_create_personal_access_tokens_table.php
+|   |       2025_12_08_071853_add_role_to_users_table.php
+|   |       2025_12_09_073708_create_orders_table.php
+|   |       2025_12_09_073709_create_order_items_table.php
+|   |       2025_12_09_073709_create_payments_table.php
+|   |       
+|   \---seeders
+|           DatabaseSeeder.php
+|           
++---public
+|       .htaccess
+|       favicon.ico
+|       index.php
+|       robots.txt
+|       
++---resources
+|   +---css
+|   |       app.css
+|   |       
+|   +---js
+|   |       app.js
+|   |       bootstrap.js
+|   |       
+|   \---views
+|       |   welcome.blade.php
+|       |   
+|       \---pdf
+|               invoice.blade.php
+|               
++---routes
+|       api.php
+|       console.php
+|       web.php
+|       
++---storage
+|   +---app
+|   |   |   .gitignore
+|   |   |   
+|   |   +---private
+|   |   |       .gitignore
+|   |   |       
+|   |   \---public
+|   |           .gitignore
+|   |           
+|   +---framework
+|   |   |   .gitignore
+|   |   |   
+|   |   +---cache
+|   |   |   |   .gitignore
+|   |   |   |   
+|   |   |   \---data
+|   |   |           .gitignore
+|   |   |           
+|   |   +---sessions
+|   |   |       .gitignore
+|   |   |       
+|   |   +---testing
+|   |   |       .gitignore
+|   |   |       
+|   |   \---views
+|   |           .gitignore
+|   |           
+|   \---logs
+|           .gitignore
+|           
+\---tests
+    |   TestCase.php
+    |   
+    +---Feature
+    |       ExampleTest.php
+    |       
+    \---Unit
+            ExampleTest.php
+            
